@@ -6,14 +6,14 @@ The aim of the project is to design and develop a user model that is suitable fo
 * Be independent of the health apps that the owner has been using; 
 * Provide an interface for the owner to inspect and modify the model when needed.
 
-Objectives are:
-1. Identify relevant parameters to be kept in the model for health management (student-focussed)
-2. Identify sources of data for the parameters; and their formats
-3. Implement Representation and storage of such a data model
-4. Design and develop an interface for interaction
-5. Test and evaluate the design of user model 
+Objectives are:  
+1. Identify relevant parameters to be kept in the model for health management (student-focussed)  
+2. Identify sources of data for the parameters; and their formats  
+3. Implement Representation and storage of such a data model  
+4. Design and develop an interface for interaction  
+5. Test and evaluate the design of user model   
 
-Deliverables are:
-1. Template of the user model, which is the results of objectives 1 and 2
-2. Example of User model representation in chosen technique(s), which is the results of objective 3
+Deliverables are:  
+1. Template of the user model, which is the results of objectives 1 and 2  
+2. Example of User model representation in chosen technique(s), which is the results of objective 3  
 3. Prototype of interface of an app, to interact with user model, which is the results of objectives 4 and 5 
