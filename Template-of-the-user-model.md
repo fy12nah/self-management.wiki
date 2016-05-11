@@ -1,1 +1,0 @@
-This page is for user model's template
